@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 24 24" font-family="Helvetica Neue,Arial,sans-serif">
-<path d="M5 2H14L20 8V22H5ZM14 2V8H20M9 12H16M9 16H14" stroke="#388E91" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 94 28" width="94" height="28">
+  <style>svg{color:#00796B} @media (prefers-color-scheme:dark){svg{color:#42E8D0}}</style>
+  <g transform="translate(3 3) scale(.9)"><path d="M5 2H14L20 8V22H5ZM14 2V8H20M9 12H16M9 16H14" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="none"/></g>
+  <text x="30" y="19.5" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="600" fill="currentColor">Résumé</text>
 </svg>

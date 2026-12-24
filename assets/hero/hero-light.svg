@@ -14,12 +14,12 @@
 <path d="M848 88v-24q0-32 32-32h24M1368 472v24q0 32-32 32h-24" stroke="#00796B" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
 <g transform="translate(880 468) scale(.8)"><path d="M4 32V4L26 32V4M26 22L46 4M35 14L48 32M78 4H61Q49 4 54 14Q56 18 63 18H70Q82 18 78 28Q76 32 70 32H55" stroke="#42E8D0" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
 </g><text x="56" y="68" font-size="23" fill="#00796B" font-weight="650" letter-spacing="3">●  KATHMANDU, NEPAL</text>
-<text x="50" y="184" font-size="120" fill="#101820" font-weight="750" letter-spacing="-4">Nitish</text>
+<text x="50" y="180" font-size="120" fill="#101820" font-weight="750" letter-spacing="-4">Nitish</text>
 <text x="50" y="294" font-size="120" fill="#101820" font-weight="750" letter-spacing="-4">Kumar Singh<tspan fill="#00796B">.</tspan></text>
 <text x="56" y="363" font-size="42" fill="#00796B" font-weight="650" >Mobile Application Developer</text>
-<text x="56" y="415" font-size="30" fill="#475569" font-weight="500" >Building intuitive apps with thoughtful engineering.</text>
+<text x="56" y="420" font-size="30" fill="#475569" font-weight="500" >Building intuitive apps with thoughtful engineering.</text>
 <path d="M56 464H768" stroke="#DCE5E9" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
 <path d="M56 464H120" stroke="#00796B" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
-<text x="56" y="514" font-size="22" fill="#475569" font-weight="600" letter-spacing="1.6">MOBILE APPS   •   WEB DEVELOPMENT   •   NETWORKING</text>
+<text x="56" y="514" font-size="23" fill="#475569" font-weight="600" letter-spacing="1.6">MOBILE APPS   •   WEB DEVELOPMENT   •   NETWORKING</text>
 
 </svg>
