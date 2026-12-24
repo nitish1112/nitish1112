@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 720 384" font-family="Helvetica Neue,Arial,sans-serif">
+<rect x="0" y="0" width="720" height="384" rx="20" fill="#10161B" stroke="none" stroke-width="2"/>
+<g transform="translate(120 0)"><text x="-12" y="36" font-size="24" fill="#77D9FF" font-weight="600" >01</text>
+<g transform="translate(-22 60)"><path d="M32 16A16 16 0 1 1 0 16A16 16 0 1 1 32 16M28 28L44 44M10 16H22" stroke="#42E8D0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+</g><text x="0" y="155" font-size="34" fill="#F5F7FA" font-weight="650" text-anchor="middle">Understand</text>
+<path d="M64 82H176M166 72L176 82 166 92" stroke="#A9B7C2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+</g><g transform="translate(360 0)"><text x="-12" y="36" font-size="24" fill="#77D9FF" font-weight="600" >02</text>
+<g transform="translate(-22 60)"><path d="M0 0H44V44H0ZM0 14H44M16 14V44M24 24H36" stroke="#42E8D0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+</g><text x="0" y="155" font-size="34" fill="#F5F7FA" font-weight="650" text-anchor="middle">Design</text>
+<path d="M64 82H176M166 72L176 82 166 92" stroke="#A9B7C2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+</g><g transform="translate(600 0)"><text x="-12" y="36" font-size="24" fill="#77D9FF" font-weight="600" >03</text>
+<g transform="translate(-22 60)"><path d="M12 8L0 22 12 36M32 8L44 22 32 36M26 2L18 42" stroke="#42E8D0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+</g><text x="0" y="155" font-size="34" fill="#F5F7FA" font-weight="650" text-anchor="middle">Develop</text>
+</g><g transform="translate(120 184)"><text x="-12" y="36" font-size="24" fill="#77D9FF" font-weight="600" >04</text>
+<g transform="translate(-22 60)"><path d="M2 4H42V40H2ZM10 22L18 30 34 14" stroke="#42E8D0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+</g><text x="0" y="155" font-size="34" fill="#F5F7FA" font-weight="650" text-anchor="middle">Test</text>
+<path d="M64 82H176M166 72L176 82 166 92" stroke="#A9B7C2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+</g><g transform="translate(360 184)"><text x="-12" y="36" font-size="24" fill="#77D9FF" font-weight="600" >05</text>
+<g transform="translate(-22 60)"><path d="M4 20A18 18 0 0 1 38 12M38 2V14H26M40 24A18 18 0 0 1 6 32M6 42V30H18" stroke="#42E8D0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+</g><text x="0" y="155" font-size="34" fill="#F5F7FA" font-weight="650" text-anchor="middle">Refine</text>
+<path d="M64 82H176M166 72L176 82 166 92" stroke="#A9B7C2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+</g><g transform="translate(600 184)"><text x="-12" y="36" font-size="24" fill="#77D9FF" font-weight="600" >06</text>
+<g transform="translate(-22 60)"><path d="M2 12L22 2 42 12V34L22 44 2 34ZM2 12L22 22 42 12M22 22V44M12 7L32 17" stroke="#42E8D0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+</g><text x="0" y="155" font-size="34" fill="#F5F7FA" font-weight="650" text-anchor="middle">Deliver</text>
+</g>
+</svg>
