@@ -11,32 +11,42 @@
   }
   :target * { animation: none !important; }
 </style>
+<defs>
+  <filter id="glow" filterUnits="userSpaceOnUse" x="32" y="56" width="176" height="52" color-interpolation-filters="sRGB">
+    <feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#26FDE0" flood-opacity=".85"/>
+  </filter>
+</defs>
 <rect x="0" y="0" width="1200" height="192" rx="20" fill="#10161B" stroke="none" stroke-width="2"/>
 <g transform="translate(100 0)"><text x="0" text-anchor="middle" y="36" font-size="27" fill="#77D9FF" font-weight="600" >01</text>
 <g transform="translate(-25 57) scale(1.14)"><path d="M32 16A16 16 0 1 1 0 16A16 16 0 1 1 32 16M28 28L44 44M10 16H22" stroke="#42E8D0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
 </g><text x="0" y="155" font-size="28" fill="#F5F7FA" font-weight="650" text-anchor="middle">Understand</text>
 <path d="M56 82H148M138 72L148 82 138 92" stroke="#A9B7C2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
-<path class="flow" d="M56 82H148" pathLength="100" stroke="#42E8D0" stroke-width="5" stroke-linecap="round" stroke-dasharray="22 122" style="animation-delay:0s"/>
+<path class="flow" d="M56 82H148" pathLength="100" stroke="#42E8D0" stroke-width="9" stroke-linecap="round" stroke-dasharray="22 122" style="animation-delay:0s" filter="url(#glow)"/>
+<path class="flow" d="M56 82H148" pathLength="100" stroke="#DAFFFA" stroke-width="3" stroke-linecap="round" stroke-dasharray="22 122" style="animation-delay:0s"/>
 </g><g transform="translate(300 0)"><text x="0" text-anchor="middle" y="36" font-size="27" fill="#77D9FF" font-weight="600" >02</text>
 <g transform="translate(-25 57) scale(1.14)"><path d="M0 0H44V44H0ZM0 14H44M16 14V44M24 24H36" stroke="#42E8D0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
 </g><text x="0" y="155" font-size="28" fill="#F5F7FA" font-weight="650" text-anchor="middle">Design</text>
 <path d="M56 82H148M138 72L148 82 138 92" stroke="#A9B7C2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
-<path class="flow" d="M56 82H148" pathLength="100" stroke="#42E8D0" stroke-width="5" stroke-linecap="round" stroke-dasharray="22 122" style="animation-delay:1s"/>
+<path class="flow" d="M56 82H148" pathLength="100" stroke="#42E8D0" stroke-width="9" stroke-linecap="round" stroke-dasharray="22 122" style="animation-delay:1s" filter="url(#glow)"/>
+<path class="flow" d="M56 82H148" pathLength="100" stroke="#DAFFFA" stroke-width="3" stroke-linecap="round" stroke-dasharray="22 122" style="animation-delay:1s"/>
 </g><g transform="translate(500 0)"><text x="0" text-anchor="middle" y="36" font-size="27" fill="#77D9FF" font-weight="600" >03</text>
 <g transform="translate(-25 57) scale(1.14)"><path d="M12 8L0 22 12 36M32 8L44 22 32 36M26 2L18 42" stroke="#42E8D0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
 </g><text x="0" y="155" font-size="28" fill="#F5F7FA" font-weight="650" text-anchor="middle">Develop</text>
 <path d="M56 82H148M138 72L148 82 138 92" stroke="#A9B7C2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
-<path class="flow" d="M56 82H148" pathLength="100" stroke="#42E8D0" stroke-width="5" stroke-linecap="round" stroke-dasharray="22 122" style="animation-delay:2s"/>
+<path class="flow" d="M56 82H148" pathLength="100" stroke="#42E8D0" stroke-width="9" stroke-linecap="round" stroke-dasharray="22 122" style="animation-delay:2s" filter="url(#glow)"/>
+<path class="flow" d="M56 82H148" pathLength="100" stroke="#DAFFFA" stroke-width="3" stroke-linecap="round" stroke-dasharray="22 122" style="animation-delay:2s"/>
 </g><g transform="translate(700 0)"><text x="0" text-anchor="middle" y="36" font-size="27" fill="#77D9FF" font-weight="600" >04</text>
 <g transform="translate(-25 57) scale(1.14)"><path d="M2 4H42V40H2ZM10 22L18 30 34 14" stroke="#42E8D0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
 </g><text x="0" y="155" font-size="28" fill="#F5F7FA" font-weight="650" text-anchor="middle">Test</text>
 <path d="M56 82H148M138 72L148 82 138 92" stroke="#A9B7C2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
-<path class="flow" d="M56 82H148" pathLength="100" stroke="#42E8D0" stroke-width="5" stroke-linecap="round" stroke-dasharray="22 122" style="animation-delay:3s"/>
+<path class="flow" d="M56 82H148" pathLength="100" stroke="#42E8D0" stroke-width="9" stroke-linecap="round" stroke-dasharray="22 122" style="animation-delay:3s" filter="url(#glow)"/>
+<path class="flow" d="M56 82H148" pathLength="100" stroke="#DAFFFA" stroke-width="3" stroke-linecap="round" stroke-dasharray="22 122" style="animation-delay:3s"/>
 </g><g transform="translate(900 0)"><text x="0" text-anchor="middle" y="36" font-size="27" fill="#77D9FF" font-weight="600" >05</text>
 <g transform="translate(-25 57) scale(1.14)"><path d="M4 20A18 18 0 0 1 38 12M38 2V14H26M40 24A18 18 0 0 1 6 32M6 42V30H18" stroke="#42E8D0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
 </g><text x="0" y="155" font-size="28" fill="#F5F7FA" font-weight="650" text-anchor="middle">Refine</text>
 <path d="M56 82H148M138 72L148 82 138 92" stroke="#A9B7C2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
-<path class="flow" d="M56 82H148" pathLength="100" stroke="#42E8D0" stroke-width="5" stroke-linecap="round" stroke-dasharray="22 122" style="animation-delay:4s"/>
+<path class="flow" d="M56 82H148" pathLength="100" stroke="#42E8D0" stroke-width="9" stroke-linecap="round" stroke-dasharray="22 122" style="animation-delay:4s" filter="url(#glow)"/>
+<path class="flow" d="M56 82H148" pathLength="100" stroke="#DAFFFA" stroke-width="3" stroke-linecap="round" stroke-dasharray="22 122" style="animation-delay:4s"/>
 </g><g transform="translate(1100 0)"><text x="0" text-anchor="middle" y="36" font-size="27" fill="#77D9FF" font-weight="600" >06</text>
 <g transform="translate(-25 57) scale(1.14)"><path d="M2 12L22 2 42 12V34L22 44 2 34ZM2 12L22 22 42 12M22 22V44M12 7L32 17" stroke="#42E8D0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
 </g><text x="0" y="155" font-size="28" fill="#F5F7FA" font-weight="650" text-anchor="middle">Deliver</text>
