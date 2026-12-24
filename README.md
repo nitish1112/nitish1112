@@ -1,13 +1,13 @@
 <p>
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/hero/hero-mobile-dark.svg#still">
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="assets/hero/hero-mobile-light.svg#still">
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/hero/hero-dark.svg#still">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero/hero-light.svg#still">
-  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/hero/hero-mobile-dark.svg">
-  <source media="(max-width: 900px)" srcset="assets/hero/hero-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero/hero-dark.svg">
-  <img src="assets/hero/hero-light.svg" width="100%" alt="Nitish Kumar Singh, Mobile Application Developer in Kathmandu, Nepal">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/hero/hero-mobile-dark-motion.svg#still">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="assets/hero/hero-mobile-light-motion.svg#still">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/hero/hero-dark-motion.svg#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero/hero-light-motion.svg#still">
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/hero/hero-mobile-dark-motion.svg">
+  <source media="(max-width: 900px)" srcset="assets/hero/hero-mobile-light-motion.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero/hero-dark-motion.svg">
+  <img src="assets/hero/hero-light-motion.svg" width="100%" alt="Nitish Kumar Singh, Mobile Application Developer in Kathmandu, Nepal">
 </picture>
 </p>
 
@@ -82,14 +82,14 @@ React · TypeScript · Tailwind CSS · Framer Motion · Vite
 ## Engineering approach
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/illustrations/workflow-mobile-dark.svg#still">
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="assets/illustrations/workflow-mobile-light.svg#still">
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/illustrations/workflow-dark.svg#still">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/illustrations/workflow-light.svg#still">
-  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/illustrations/workflow-mobile-dark.svg">
-  <source media="(max-width: 900px)" srcset="assets/illustrations/workflow-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/illustrations/workflow-dark.svg">
-  <img src="assets/illustrations/workflow-light.svg" width="100%" alt="Understand, design, develop, test, refine and deliver.">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/illustrations/workflow-mobile-dark-motion.svg#still">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="assets/illustrations/workflow-mobile-light-motion.svg#still">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/illustrations/workflow-dark-motion.svg#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/illustrations/workflow-light-motion.svg#still">
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/illustrations/workflow-mobile-dark-motion.svg">
+  <source media="(max-width: 900px)" srcset="assets/illustrations/workflow-mobile-light-motion.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/illustrations/workflow-dark-motion.svg">
+  <img src="assets/illustrations/workflow-light-motion.svg" width="100%" alt="Understand, design, develop, test, refine and deliver.">
 </picture>
 
 - **Understand the task.** Identify what the user needs and where the current flow breaks down.
