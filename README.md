@@ -1,13 +1,13 @@
 <p>
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/hero/hero-mobile-dark-glow.svg#still">
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="assets/hero/hero-mobile-light-glow.svg#still">
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/hero/hero-dark-glow.svg#still">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero/hero-light-glow.svg#still">
-  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/hero/hero-mobile-dark-glow.svg">
-  <source media="(max-width: 900px)" srcset="assets/hero/hero-mobile-light-glow.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero/hero-dark-glow.svg">
-  <img src="assets/hero/hero-light-glow.svg" width="100%" alt="Nitish Kumar Singh, Mobile Application Developer in Kathmandu, Nepal">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/hero/hero-mobile-dark-orbit.svg#still">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="assets/hero/hero-mobile-light-orbit.svg#still">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/hero/hero-dark-orbit.svg#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero/hero-light-orbit.svg#still">
+  <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/hero/hero-mobile-dark-orbit.svg">
+  <source media="(max-width: 900px)" srcset="assets/hero/hero-mobile-light-orbit.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero/hero-dark-orbit.svg">
+  <img src="assets/hero/hero-light-orbit.svg" width="100%" alt="Nitish Kumar Singh, Mobile Application Developer in Kathmandu, Nepal">
 </picture>
 </p>
 
