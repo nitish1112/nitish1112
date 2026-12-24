@@ -1,62 +1,43 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/nitish1112/nitish1112/main/profile-banner.png">
-    <img src="profile-motion.gif" width="100%" alt="Nitish Kumar Singh, mobile application developer in Kathmandu, Nepal.">
-  </picture>
-</p>
+<picture>
+  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/compact-dark.svg">
+  <source media="(max-width: 767px)" srcset="assets/compact-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img width="100%" src="assets/hero-light.svg" alt="Nitish Kumar Singh, mobile application developer in Kathmandu, Nepal. Building thoughtful mobile experiences with clean, reliable engineering.">
+</picture>
 
-<p align="center">
-  <a href="https://github.com/nitish1112/nitishsingh"><strong>Portfolio code</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/nitish-kumar-singh-51a598358/">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/nitish1112?tab=repositories">Repositories</a>
-</p>
+[Portfolio repo](https://github.com/nitish1112/nitishsingh) · [LinkedIn](https://www.linkedin.com/in/nitish-kumar-singh-51a598358/) · [Email](mailto:nitishsingh32211@gmail.com) · [Résumé](https://raw.githubusercontent.com/nitish1112/nitishsingh/main/public/resume/Nitish-Kumar-Singh-Resume.pdf) · [Repositories](https://github.com/nitish1112?tab=repositories)
 
-<p align="center">
-  <a href="#selected-work">Selected work</a>
-  &nbsp;·&nbsp;
-  <a href="#technical-expertise">Technical expertise</a>
-  &nbsp;·&nbsp;
-  <a href="#engineering-approach">Engineering approach</a>
-</p>
+I’m Nitish, a mobile application developer based in Kathmandu, Nepal. I care about how easily someone can finish a task on a small screen and how easily another developer can change the code behind it. My background in computer systems and networking helps me trace problems across the app, device and network.
 
-## About
+## Developer portfolio
 
-I’m a mobile application developer based in Kathmandu, Nepal, with a degree in Computer Systems Engineering (IT). During my internship at **Digit Nepal**, I worked with UI/UX designers, backend developers, and QA teams to build mobile applications. My computer systems background includes subnetting, virtualization, and network troubleshooting.
+<img src="assets/portfolio.svg" width="100%" alt="One content file supplies the portfolio across different screen sizes.">
 
-<img src="technical-focus.png" alt="Focus areas. Mobile application development. React and TypeScript. Networking, subnetting, and troubleshooting.">
+A responsive site where recruiters can review my experience, download my résumé and get in touch. I keep the content in a single TypeScript file so I can update my work history without editing the layout.
 
-## Selected work
+For visitors who prefer reduced motion, the site skips the background video and simplifies transitions.
 
-### [Developer portfolio](https://github.com/nitish1112/nitishsingh)
+**React · TypeScript · Tailwind CSS · Framer Motion · Vite**
 
-A responsive website that brings my experience, education, and projects together. The portfolio keeps résumé data in a dedicated TypeScript file so I can update the content without editing presentation components.
-
-<img src="portfolio-architecture.png" width="100%" alt="Portfolio architecture: typed résumé data feeds React and Tailwind components, then Vite produces the production build.">
-
-- **Content model** — [`src/data/portfolio.ts`](https://github.com/nitish1112/nitishsingh/blob/main/src/data/portfolio.ts) stores the résumé content, and [`Portfolio.tsx`](https://github.com/nitish1112/nitishsingh/blob/main/src/components/Portfolio.tsx) renders it.
-- **Interface** — Tailwind CSS handles responsive styling, with Framer Motion for animation and Lucide React for icons.
-- **Build and preview** — The project documents how to run Vite locally, create a production build, and preview the result before deployment.
-
-[View source and setup instructions](https://github.com/nitish1112/nitishsingh#readme)
+[View source](https://github.com/nitish1112/nitishsingh) · [Explore the interface code](https://github.com/nitish1112/nitishsingh/blob/main/src/components/Portfolio.tsx)
 
 ## Technical expertise
 
-| Area | Experience |
-| --- | --- |
-| Mobile development | Mobile application development and collaboration with design, backend, and QA teams |
-| Web development | React, TypeScript, Tailwind CSS, and Vite |
-| Computer systems | Networking, subnetting, virtualization, and troubleshooting |
+- **Mobile** — Interface implementation, debugging, performance tuning and testing
+- **Frontend** — Responsive layouts, typed components and accessible motion
+- **Development tools** — Git and GitHub
+- **Systems and networking** — IP addressing, subnetting, network troubleshooting and virtualization with VMware and VirtualBox
 
-## Engineering approach
+## Experience and education
 
-<img src="development-workflow.png" width="100%" alt="Development workflow: model the content, build responsive components, and preview the production build.">
+**Digit Nepal · Mobile Application Development Intern**<br>
+June 2025 – February 2026
 
-- **Keep content easy to update.** Store frequently edited data separately from the views that render it.
-- **Check the production output.** Build and preview the site locally before deployment.
-- **Work across disciplines.** Coordinate with designers, backend developers, and QA during mobile app development.
+I built mobile features with UI/UX designers and backend developers, reviewed code and worked with QA engineers on testing. I also helped deploy releases.
 
-## Connect
+**BSc (Hons) Computer Systems Engineering (IT)**<br>
+ISMT College, Kathmandu · 2025
 
-[LinkedIn](https://www.linkedin.com/in/nitish-kumar-singh-51a598358/) · [GitHub repositories](https://github.com/nitish1112?tab=repositories)
+## Let’s connect
+
+Have a mobile project in mind or an engineering role to discuss? [Email me](mailto:nitishsingh32211@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/nitish-kumar-singh-51a598358/).
