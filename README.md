@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="profile-banner.png" width="100%" alt="Nitish Kumar Singh. Mobile application developer in Kathmandu, Nepal. Mobile apps, web development, and networking.">
+  <img src="profile-banner.png" alt="Nitish Kumar Singh, mobile application developer in Kathmandu, Nepal.">
 </p>
 
 <p align="center">
@@ -10,14 +10,52 @@
   <a href="https://github.com/nitish1112?tab=repositories">Repositories</a>
 </p>
 
+<p align="center">
+  <a href="#selected-work">Selected work</a>
+  &nbsp;·&nbsp;
+  <a href="#technical-expertise">Technical expertise</a>
+  &nbsp;·&nbsp;
+  <a href="#engineering-approach">Engineering approach</a>
+</p>
+
 ## About
 
-I’m a mobile application developer and IT graduate based in Kathmandu, Nepal. At Digit Nepal, I worked with UI/UX designers, backend developers, and QA teams to build mobile apps. My computer systems background includes networking, subnetting, and troubleshooting.
+I’m a mobile application developer based in Kathmandu, Nepal, with a degree in Computer Systems Engineering (IT). During my internship at **Digit Nepal**, I worked with UI/UX designers, backend developers, and QA teams to build mobile applications. My computer systems background includes subnetting, virtualization, and network troubleshooting.
 
-<img src="technical-focus.png" width="100%" alt="Technical focus. Mobile application development. Web development with React and TypeScript. Networking, subnetting, and troubleshooting.">
+<img src="technical-focus.png" alt="Focus areas. Mobile application development. React and TypeScript. Networking, subnetting, and troubleshooting.">
 
 ## Selected work
 
 ### [Developer portfolio](https://github.com/nitish1112/nitishsingh)
 
-A responsive website showcasing my experience, education, and projects. Built with **React, TypeScript, Vite, and Tailwind CSS**.
+A responsive website that brings my experience, education, and projects together. The portfolio keeps résumé data in a dedicated TypeScript file so I can update the content without editing presentation components.
+
+```mermaid
+flowchart LR
+    A[TypeScript portfolio data] --> B[React components]
+    B --> C[Responsive portfolio]
+```
+
+- **Content model** — [`src/data/portfolio.ts`](https://github.com/nitish1112/nitishsingh/blob/main/src/data/portfolio.ts) stores the résumé content, and [`Portfolio.tsx`](https://github.com/nitish1112/nitishsingh/blob/main/src/components/Portfolio.tsx) renders it.
+- **Interface** — Tailwind CSS handles responsive styling, with Framer Motion for animation and Lucide React for icons.
+- **Build and preview** — The project documents how to run Vite locally, create a production build, and preview the result before deployment.
+
+[View source and setup instructions](https://github.com/nitish1112/nitishsingh#readme)
+
+## Technical expertise
+
+| Area | Experience |
+| --- | --- |
+| Mobile development | Mobile application development and collaboration with design, backend, and QA teams |
+| Web development | React, TypeScript, Tailwind CSS, and Vite |
+| Computer systems | Networking, subnetting, virtualization, and troubleshooting |
+
+## Engineering approach
+
+- **Keep content easy to update.** Store frequently edited data separately from the views that render it.
+- **Check the production output.** Build and preview the site locally before deployment.
+- **Work across disciplines.** Coordinate with designers, backend developers, and QA during mobile app development.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/nitish-kumar-singh-51a598358/) · [GitHub repositories](https://github.com/nitish1112?tab=repositories)
