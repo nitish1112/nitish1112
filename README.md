@@ -1,5 +1,9 @@
 <p>
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/hero/hero-mobile-dark.svg#still">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="assets/hero/hero-mobile-light.svg#still">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/hero/hero-dark.svg#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero/hero-light.svg#still">
   <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/hero/hero-mobile-dark.svg">
   <source media="(max-width: 900px)" srcset="assets/hero/hero-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero/hero-dark.svg">
@@ -78,6 +82,10 @@ React · TypeScript · Tailwind CSS · Framer Motion · Vite
 ## Engineering approach
 
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/illustrations/workflow-mobile-dark.svg#still">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="assets/illustrations/workflow-mobile-light.svg#still">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/illustrations/workflow-dark.svg#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/illustrations/workflow-light.svg#still">
   <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/illustrations/workflow-mobile-dark.svg">
   <source media="(max-width: 900px)" srcset="assets/illustrations/workflow-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/illustrations/workflow-dark.svg">
